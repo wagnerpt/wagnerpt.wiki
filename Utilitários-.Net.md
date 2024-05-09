@@ -1,5 +1,3 @@
-# Utilitários .Net
-
 ## Ferramentas
 
 ### OutDated
