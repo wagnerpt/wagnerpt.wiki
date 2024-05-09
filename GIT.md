@@ -1,4 +1,4 @@
-## Conferir mudanças que aconteceram em um PR
+## Conferir mudanças que subirão antes de fazer um PR
 - Fazer um git pull para atualizar seu ambiente
 - Fazer um git diff
 ```bash
